@@ -144,13 +144,13 @@ public class VoidBladeEntity extends Entity implements ItemSupplier {
 
 		for (LivingEntity victim : level.getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(radius), e -> canHit(e))) {
 			if (riftTime == 0) {
-				victim.invulnerableTime = 0;
+				victim.damageCooldownTime = 0;
 				victim.hurtServer(level, source, 4.0F * riftLevel);
 			} else if (victim.getMaxHealth() < 200.0F) {
 				Vec3 pull = center.subtract(victim.position());
 				if (pull.length() > 0.6) {
 					victim.setDeltaMovement(pull.normalize().scale(0.3));
-					victim.hurtMarked = true;
+					victim.syncVelocity = true;
 				}
 			}
 		}
@@ -194,7 +194,7 @@ public class VoidBladeEntity extends Entity implements ItemSupplier {
 
 		for (LivingEntity victim : level.getEntitiesOfClass(LivingEntity.class, sweep, e -> canHit(e))) {
 			if (!alreadyHit.add(victim.getId())) continue;
-			victim.invulnerableTime = 0;
+			victim.damageCooldownTime = 0;
 			if (!victim.hurtServer(level, source, HIT_DAMAGE)) continue;
 
 			level.playSound(null, victim.getX(), victim.getY(), victim.getZ(), ModContent.IMPACT, SoundSource.PLAYERS, 1.0F, 0.9F + random.nextFloat() * 0.2F);

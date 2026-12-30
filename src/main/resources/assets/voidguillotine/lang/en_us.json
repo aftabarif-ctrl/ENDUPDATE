@@ -1,0 +1,20 @@
+{
+ "item.voidguillotine.void_guillotine": "Void Guillotine",
+ "item.voidguillotine.void_blade": "Void Blade",
+ "entity.voidguillotine.void_blade": "Void Blade",
+ "item.voidguillotine.lore1": "Forged by a civilization the End forgot.",
+ "item.voidguillotine.lore2": "Attack: hurl the crescent  |  Use: Overload",
+ "death.attack.voidguillotine.blade": "%1$s was severed by the void",
+ "death.attack.voidguillotine.blade.player": "%1$s was severed by %2$s's Void Guillotine",
+ "subtitles.voidguillotine.throw": "Void blade spins out",
+ "subtitles.voidguillotine.impact": "Void blade cleaves",
+ "subtitles.voidguillotine.catch": "Void blade returns",
+ "subtitles.voidguillotine.overload": "Void Guillotine overloads",
+ "subtitles.voidguillotine.powerdown": "Overload fades",
+ "subtitles.voidguillotine.hum": "Void ring hums",
+ "item.voidguillotine.void_sigil": "Void Sigil",
+ "entity.voidguillotine.void_executioner": "The Void Executioner",
+ "enchantment.voidguillotine.event_horizon": "Event Horizon",
+ "voidguillotine.sigil.wrong_dimension": "The sigil only answers in the End.",
+ "voidguillotine.sigil.exists": "The Executioner already walks here."
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "OEO",
+  "EDE",
+  "OEO"
+ ],
+ "key": {
+  "O": "minecraft:crying_obsidian",
+  "E": "minecraft:ender_eye",
+  "D": "minecraft:diamond"
+ },
+ "result": {
+  "id": "voidguillotine:void_sigil",
+  "count": 1
+ }
+}

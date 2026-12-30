@@ -123,7 +123,7 @@ public class VoidExecutionerEntity extends WitherSkeleton {
 			}
 			if (inside && player.hurtServer(level, level.damageSources().mobAttack(this), attack == 0 ? 12.0F : 16.0F) && attack == 0) {
 				player.setDeltaMovement(player.getDeltaMovement().add(0, 0.9, 0));
-				player.hurtMarked = true;
+				player.syncVelocity = true;
 			}
 		}
 

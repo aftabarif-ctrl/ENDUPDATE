@@ -130,7 +130,7 @@ public class VoidBladeEntity extends Entity implements ItemSupplier {
 		}
 		pinned.teleportTo(pinPosition.x, pinPosition.y, pinPosition.z);
 		pinned.setDeltaMovement(Vec3.ZERO);
-		pinned.hurtMarked = true;
+		pinned.syncVelocity = true;
 		level.sendParticles(ParticleTypes.REVERSE_PORTAL, pinned.getX(), pinned.getY(0.5), pinned.getZ(), 6, 0.4, 0.4, 0.4, 0.05);
 	}
 
